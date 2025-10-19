@@ -236,10 +236,8 @@ class MessageDeliveryReplyResponse(Base):
             date specified in date.
         :param kwargs:
         """
-        super(MessageDeliveryReplyResponse, self).__init__(**kwargs)
-
-        self.status = status
-        self.success = success
+        """TODO: Implement this function"""
+        pass
 
 
 class MessageDeliveryPushResponse(Base):

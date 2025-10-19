@@ -531,10 +531,8 @@ class SeparatorComponent(FlexComponent):
         :param str color: Color of the separator. Use a hexadecimal color code
         :param kwargs:
         """
-        super(SeparatorComponent, self).__init__(**kwargs)
-        self.type = 'separator'
-        self.margin = margin
-        self.color = color
+        """TODO: Implement this function"""
+        pass
 
 
 class SpacerComponent(FlexComponent):

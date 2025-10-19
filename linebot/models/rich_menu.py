@@ -118,9 +118,5 @@ class RichMenuBounds(with_metaclass(ABCMeta, Base)):
         :param int height: Height of the area.
         :param kwargs:
         """
-        super(RichMenuBounds, self).__init__(**kwargs)
-
-        self.x = x
-        self.y = y
-        self.width = width
-        self.height = height
+        """TODO: Implement this function"""
+        pass

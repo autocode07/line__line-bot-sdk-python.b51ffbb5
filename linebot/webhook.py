@@ -177,7 +177,7 @@ class WebhookParser(object):
             return events
 
 
-class WebhookHandler(object):
+class WebhookHandler():
     """Webhook Handler.
 
     Please read https://github.com/line/line-bot-sdk-python#webhookhandler
@@ -204,13 +204,8 @@ class WebhookHandler(object):
         :return: decorator
         """
         def decorator(func):
-            if isinstance(message, (list, tuple)):
-                for it in message:
-                    self.__add_handler(func, event, message=it)
-            else:
-                self.__add_handler(func, event, message=message)
-
-            return func
+            """TODO: Implement this function"""
+            pass
 
         return decorator
 
@@ -275,6 +270,11 @@ class WebhookHandler(object):
             return len(arg_spec.args)
 
     @staticmethod
+    def __get_handler_key(event, message=None):
+        if message is None:
+            return event.__name__
+        else:
+            return event.__name__ + '_' + message.__name__
     def __get_handler_key(event, message=None):
         if message is None:
             return event.__name__

@@ -260,4 +260,5 @@ class RequestsHttpResponse(HttpResponse):
         :param int chunk_size:
         :param bool decode_unicode:
         """
-        return self.response.iter_content(chunk_size=chunk_size, decode_unicode=decode_unicode)
+        """TODO: Implement this function"""
+        pass
