@@ -204,12 +204,8 @@ class WebhookHandler(object):
         :return: decorator
         """
         def decorator(func):
-            if isinstance(message, (list, tuple)):
-                for it in message:
-                    self.__add_handler(func, event, message=it)
-            else:
-                self.__add_handler(func, event, message=message)
-
+            """TODO: Implement this function"""
+            self.__add_handler(func, event, message)
             return func
 
         return decorator
