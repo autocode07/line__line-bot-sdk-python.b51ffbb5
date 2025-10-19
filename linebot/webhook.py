@@ -121,13 +121,6 @@ class WebhookPayload(object):
 class WebhookParser(object):
     """Webhook Parser."""
 
-    def __init__(self, channel_secret):
-        """__init__ method.
-
-        :param str channel_secret: Channel secret (as text)
-        """
-        self.signature_validator = SignatureValidator(channel_secret)
-
     def parse(self, body, signature, as_payload=False):
         """Parse webhook request body as text.
 
